@@ -3,6 +3,10 @@ usb-devices
 ```
 
 ```
+ls -l /dev/ttyUSB*
+```
+
+```
 cd /sys/class/tty
 ```
 
